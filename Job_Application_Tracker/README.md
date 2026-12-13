@@ -16,7 +16,7 @@ Python, SQLite, SQL, CLI
 ## Run
 ```bash
 python Job_Application_Tracker.py
-```bfdf
+```
 
 The SQLite database is created automatically on first run.
 
