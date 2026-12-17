@@ -5,7 +5,7 @@ A Python command-line application for managing and tracking job applications usi
 
 ## Features
 - Add, list, search, update, and delete applications
-- Store company, role, location, status, date, and notessdfs
+- Store company, role, location, status, date, and notes
 - Track statuses: Applied, Assessment, Interview, Offer, Rejected
 - View application statistics
 - Persistent SQLite storage
