@@ -1,7 +1,7 @@
 
 # Job Application Tracker
 
-A Python command-line application for managing and tracking job applications using SQLite.hvjg
+A Python command-line application for managing and tracking job applications using SQLite.
 
 ## Features
 - Add, list, search, update, and delete applications
