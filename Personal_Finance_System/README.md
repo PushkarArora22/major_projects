@@ -7,7 +7,7 @@ A Python command-line application for recording, categorizing, and analyzing per
 - Categorize transactions
 - Store dates and descriptions
 - Generate monthly income, expense, and balance summaries
-- Analyze expenses by category jgjbkk
+- Analyze expenses by category
 - Export transaction data to CSV
 - Persistent SQLite storage
 - Input validation
